@@ -1,0 +1,73 @@
+body {
+  margin: 0;
+  background: var(--color-bg);
+  color: #fff;
+  font-family: var(--font-family);
+}
+
+.study-planner {
+  display: grid;
+  gap: 1rem;
+  max-width: 48rem;
+  margin: auto;
+  padding: 2rem 1rem;
+}
+
+.study-planner section,
+.study-planner form {
+  border: 1px solid var(--color-text);
+  border-radius: 0.75rem;
+  padding: 1rem;
+  background: var(--color-footer);
+}
+
+.study-planner h1,
+.study-planner h2 {
+  margin-top: 0;
+}
+
+.study-planner form,
+.study-planner form label,
+.study-planner__field {
+  display: grid;
+  gap: 0.5rem;
+}
+
+.study-planner button,
+.study-planner select,
+.study-planner input:not([type='checkbox']) {
+  border: 1px solid var(--color-text);
+  border-radius: 0.375rem;
+  padding: 0.5rem;
+  background: var(--color-bg);
+  color: inherit;
+  font: inherit;
+}
+
+.study-planner__actions,
+.study-planner__sessions li {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.study-planner__sessions {
+  padding: 0;
+  list-style: none;
+}
+
+.study-planner__sessions li {
+  padding: 0.5rem 0;
+  border-top: 1px solid var(--color-text);
+}
+
+.study-planner__sessions label,
+.study-planner section select {
+  margin-inline-start: 0.375rem;
+}
+
+.study-planner button:disabled {
+  opacity: 0.65;
+}
