@@ -8,7 +8,7 @@ const Article = ({ imgUrl, date, text }) => (
     </div>
     <div className="gpt3__blog-container_article-content">
       <div>
-        <p>{date}</p>
+        <p>{date && new Date(`${date} 00:00 UTC`).toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' })}</p>
         <h3>{text}</h3>
       </div>
       <p>Read Full Article</p>
