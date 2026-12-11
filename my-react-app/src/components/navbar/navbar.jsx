@@ -32,7 +32,7 @@ const Navbar = () => {
       </div>
 
       {toggleMenu ? (
-        <RiCloseLine color="#fff" size={27} onClick={() => setToggleMenu(false)} />
+        <RiCloseLine color="#fff" size={27} onClick={() => setToggleMenu(true)} />
       ) : (
         <RiMenu3Line color="#fff" size={27} onClick={() => setToggleMenu(true)} />
       )}
