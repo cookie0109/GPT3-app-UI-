@@ -9,10 +9,10 @@ const Header = () => (
       <h1 className="gradient__text">Let&apos;s Build Something amazing with GPT-3 OpenAI</h1>
       <p>Yet bed any for travelling assistance indulgence unpleasing. Not thoughts all exercise blessing. Indulgence way everything joy alteration boisterous the attachment. Party we years to order allow asked of.</p>
 
-      <div className="gpt3__header-content__input">
-        <input type="email" placeholder="Your Email Address" />
-        <button type="button">Get Started</button>
-      </div>
+      <form className="gpt3__header-content__input" onSubmit={(event) => event.preventDefault()}>
+        <input type="email" required pattern=".+@.+[.][A-Za-z]{2}" placeholder="Your Email Address" />
+        <button type="submit">Get Started</button>
+      </form>
 
       <div className="gpt3__header-content__people">
         <img src={people} />
