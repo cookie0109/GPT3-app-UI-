@@ -1,3 +1,3 @@
 export function calculateDiscount(price, discount) {
-  return price + (price * discount / 100);
+  return price - (price * discount / 100);
 }
